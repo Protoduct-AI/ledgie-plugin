@@ -1,13 +1,13 @@
 {
   "name": "ledgie",
   "displayName": "Ledgie",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check and record your Ledgie household ledger through Ledgie's hosted MCP server. Requires a Ledgie Pro subscription.",
   "author": {
     "name": "ProtoductAI Inc.",
     "email": "support@protoductai.com"
   },
-  "homepage": "https://mcp.cashew.protoductai.com",
+  "homepage": "https://mcp.ledgie.protoductai.com",
   "repository": "https://github.com/Protoduct-AI/ledgie-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",
