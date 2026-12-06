@@ -1,6 +1,6 @@
 # Ledgie plugin
 
-Connects your agent to [Ledgie](https://mcp.cashew.protoductai.com), a household ledger app for iPhone, through Ledgie's hosted MCP server at `https://mcp.cashew.protoductai.com/mcp`.
+Connects your agent to [Ledgie](https://mcp.ledgie.protoductai.com), a household ledger app for iPhone, through Ledgie's hosted MCP server at `https://mcp.ledgie.protoductai.com/mcp`.
 
 This plugin works in Cursor and Grok Bot. It contains one MCP server and one skill (`get-started`). It has no commands, hooks or local code.
 
@@ -44,9 +44,9 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 
 Ledgie only reads and writes your own ledger. It does not connect to banks or credit cards, does not move money, and does not access your email, files or calendar.
 
-- Privacy policy: https://mcp.cashew.protoductai.com/privacy
-- Terms: https://mcp.cashew.protoductai.com/terms
-- Support: https://mcp.cashew.protoductai.com/support (support@protoductai.com)
+- Privacy policy: https://mcp.ledgie.protoductai.com/privacy
+- Terms: https://mcp.ledgie.protoductai.com/terms
+- Support: https://mcp.ledgie.protoductai.com/support (support@protoductai.com)
 
 ## License
 
